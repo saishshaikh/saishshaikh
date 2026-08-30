@@ -24,8 +24,9 @@
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saishshaikh&layout=compact&theme=react-dark&hide_border=true" alt="Saish's Top Languages" />
 </p>
 
+<!-- ✅ 100% WORKING STREAK STATS -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saishshaikh&theme=react-dark&hide_border=true" width="100%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saishshaikh&theme=react-dark&hide_border=true" alt="Saish's Streak Stats" />
 </p>
 
 <p align="center">
