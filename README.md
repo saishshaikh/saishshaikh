@@ -16,15 +16,7 @@
   <i>Code • Build • Break • Fix • Repeat</i>
 </p>
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=saishshaikh&show_icons=true&theme=react-dark&hide_border=true" alt="Saish's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saishshaikh&layout=compact&theme=react-dark&hide_border=true" alt="Saish's Top Languages" />
-</p>
-
-<!-- ✅ 100% WORKING STREAK STATS -->
+<!-- ✅ 100% WORKING STREAK STATS (Aur kuch nahi) -->
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=saishshaikh&theme=react-dark&hide_border=true" alt="Saish's Streak Stats" />
 </p>
