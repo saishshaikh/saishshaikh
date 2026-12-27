@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=saishshaikh&style=for-the-badge&color=00BFFF&label=VISITORS" alt="views"/>
 </p>
 
-<h3 align="center">⚡ Saish Shaikh | AI Full-Stack MERN Developer | AI Enthusiast|Data Analyst</h3>
+<h3 align="center">⚡ Saish Shaikh | AI Full-Stack MERN Developer | AI Enthusiast| Data Analyst</h3>
 
 <p align="center">
   <b>Computer Engineer</b> & <b>MERN/Full Stack Developer</b><br>
